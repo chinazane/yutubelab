@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>MimiLab • Language listening</title>
+<link rel=stylesheet href="/style.css">
+<header><nav><b><i data-lucide=audio-lines></i> MimiLab</b><span>Listening practice</span><button id=library><i data-lucide=library></i>Library</button><button id=add><i data-lucide=plus></i> Import YouTube</button></nav></header>
+<main><section><div id=stage><canvas width=1400 height=788></canvas><button id=center aria-label=Play><i data-lucide=play></i></button><div id=embed></div></div>
+<article><small id=tag>JLPT N5　 /　 DAILY CONVERSATION</small><h1 id=titleText>Planning a Cherry Blossom Picnic</h1>
+<div class=time><span id=now>0:00</span><input type=range id=bar min=0 max=50 step=.05 value=0 aria-label=Seek><span id=total>0:50</span></div>
+<div class=controls><button id=repeat><i data-lucide=repeat-1></i>Repeat</button><button id=prev aria-label=Previous><i data-lucide=skip-back></i></button><button id=play aria-label=Play><i data-lucide=play></i></button><button id=next aria-label=Next><i data-lucide=skip-forward></i></button><button id=speed><strong>1×</strong>Speed</button></div>
+<footer><button id=pin><i data-lucide=pin></i>Pin line</button><button id=explain><i data-lucide=book-open></i>Explain</button><button id=mic><i data-lucide=mic></i>Shadow</button></footer>
+<div id=detail hidden></div></article></section>
+<aside><div class=head><h2><i data-lucide=text-align-start></i> Transcript</h2><button id=follow class=on><i data-lucide=scan-line></i> Auto-scroll</button></div>
+<div class=opts><button data-key=furi>Furigana</button><button data-key=roma>Romaji</button><button data-key=zh>Chinese</button></div>
+<div id=list></div></aside></main>
+<dialog><button id=closeBtn>✕</button><h2>Import YouTube</h2><p>Paste a YouTube link. Auto uses the first available caption track.</p><input id=url placeholder="https://www.youtube.com/watch?v=…"><div class="languages">
+<label>Caption language<select id="sourceLang"><option value="auto">Auto</option></select></label>
+<label>Translate to<select id="targetLang"><option value="off">Off</option></select></label>
+</div>
+<p>Optional subtitles (.srt or .vtt)</p><input id=file type=file accept=".srt,.vtt"><p>When translation is enabled, caption text is sent to Google Translate.</p><p id=err></p><div class=actions><button id=save>Save for later</button><button id=load>Load video</button></div></dialog>
+<dialog id=shelf><button id=dismiss aria-label="Close library">✕</button><h2>My library</h2><p>Saved and recently watched on this browser</p><div id=entries></div></dialog>
+<script src="/icons.js"></script><script src="/art.js"></script><script src="/app.js"></script>
